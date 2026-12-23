@@ -1,0 +1,13 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      cwd:
+        type: string
+        description: Optional absolute path to the repository root to audit and verify.
+  commandFunction: |-
+    (config) => ({
+      command: 'npx',
+      args: config.cwd ? ['-y', 'ratchetkit', '--cwd', config.cwd, 'mcp'] : ['-y', 'ratchetkit', 'mcp']
+    })

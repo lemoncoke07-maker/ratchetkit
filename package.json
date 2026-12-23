@@ -1,0 +1,48 @@
+{
+  "name": "ratchetkit",
+  "version": "3.0.0",
+  "description": "Zero-dependency MCP server + mechanical Git-hook ratchets blocking AI reward-hacking (@ts-ignore, test.skip, empty catch), Tarjan SCC circular imports, 4-layer DAG violations, useEffect state resets, UI slop, and secret leaks.",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "claude-code",
+    "cursor",
+    "codex",
+    "windsurf",
+    "git-hooks",
+    "ratchet",
+    "mutation-testing",
+    "architecture",
+    "tarjan",
+    "ai-coding",
+    "guardrails"
+  ],
+  "homepage": "https://ratchetkit.pages.dev",
+  "license": "MIT",
+  "author": "RatchetKit Engineering",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "ratchetkit": "./bin/ratchetkit.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "audit:self": "node ./bin/ratchetkit.js audit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lemoncoke07-maker/ratchetkit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lemoncoke07-maker/ratchetkit/issues"
+  }
+}
